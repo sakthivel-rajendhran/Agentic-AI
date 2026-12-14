@@ -59,51 +59,6 @@ Tools used:
 
 ---
 
-## 5. Step 4 – Python Student Assistant Program
-
-```python
-def student_agent(question):
-    question = question.lower()
-
-    if "timing" in question:
-        return "College timing is 9 AM to 4 PM."
-
-    elif "assignment" in question:
-        return "Please check your subject assignment deadline."
-
-    elif "placement" in question:
-        return "Start preparing aptitude, Python and communication skills."
-
-    elif "exam" in question:
-        return "Prepare unit-wise notes and practise previous questions."
-
-    # NEW FEATURE 1: Attendance Information
-    elif "attendance" in question:
-        return "Please maintain at least 75% attendance."
-
-    # NEW FEATURE 2: Library Information
-    elif "library" in question:
-        return "College library is open from 9 AM to 5 PM."
-
-    else:
-        return "Sorry, I need more information."
-
-
-print("AI STUDENT ASSISTANT")
-
-while True:
-    user_input = input("\nAsk your question: ")
-
-    if user_input.lower() == "exit":
-        print("Thank you!")
-        break
-
-    response = student_agent(user_input)
-    print("Agent:", response)
-```
-
----
-
 ## 6. Step 5 – Program Testing
 
 | Input Question | Expected Response |
