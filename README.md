@@ -7,7 +7,6 @@
 **Student Name:** Sakthivel R  
 **Department / Year:** CSE / IV Year  
 **Date:** 14 December 2026  
-**Duration:** 60–90 Minutes
 
 ---
 
